@@ -96,7 +96,7 @@ try {
     const noScript = await browser.newContext({ javaScriptEnabled: false });
     const fallback = await noScript.newPage();
     await fallback.goto(origin + prefix + "/work/");
-    expect(await fallback.locator("noscript li a").count() === 45, `${prefix}: no-JS project routes are missing`);
+    expect(await fallback.locator("noscript li a").count() === JSON.parse(readFileSync("data/projects.json", "utf8")).projects.length, `${prefix}: no-JS project routes are missing`);
     await noScript.close();
   }
   // Exercise native picture selection and the WebP fallback with cold caches.

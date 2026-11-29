@@ -1,0 +1,1627 @@
+{
+  "slug": "embryolisse-shopify-optimization",
+  "live_url": "https://embryolisse-sa.com/",
+  "hero_media": "e01-bundle-storefront-cover.webp",
+  "hero_caption": {
+    "en": "Archived bundle storefront visual — report period",
+    "ar": "لقطة مؤرشفة لعرض الباقات خلال فترة التقرير"
+  },
+  "intro": {
+    "en": {
+      "title": "Embryolisse Saudi Arabia — Shopify Store Optimization",
+      "eyebrow": "Shopify • E-commerce Optimization • Saudi Arabia",
+      "summary": "Ongoing improvements to an existing skincare storefront, covering product discovery, Arabic localization, promotional and cart experiences, accessibility and performance.",
+      "role": "Shopify Theme Customization • Storefront UX • Commerce Logic • Performance Optimization",
+      "overview": "I took over an existing Shopify storefront serving the Saudi market. My focus was to improve product discovery, localized pricing and messaging, bundles, promotional cart behavior and initial resource loading while preserving the existing store identity. The work is documented through archived comparisons, implementation notes and dated lab tests.",
+      "cta_case": "View Case Study",
+      "cta_live": "Visit Live Store"
+    },
+    "ar": {
+      "title": "إمبريوليس السعودية — تطوير وتحسين متجر Shopify",
+      "eyebrow": "Shopify • تطوير وتحسين المتاجر الإلكترونية • السعودية",
+      "summary": "تطوير متجر قائم للعناية بالبشرة، مع تحسين اكتشاف المنتجات والتعريب وتجربة العروض والسلة وإمكانية الوصول والأداء.",
+      "role": "تخصيص قوالب Shopify • تجربة التسوق • منطق المتجر • تحسين الأداء",
+      "overview": "استلمت متجر Shopify قائمًا يخدم السوق السعودي، وركزت على تطوير تجربة اكتشاف المنتجات وتعريب الأسعار والرسائل وإبراز الباقات وتوضيح منطق العروض والسلة وتقليل أعباء التحميل الأولي، مع الحفاظ على هوية المتجر. تم توثيق العمل بمقارنات مؤرخة وملاحظات تنفيذ وقياسات معملية.",
+      "cta_case": "عرض دراسة الحالة",
+      "cta_live": "زيارة المتجر"
+    }
+  },
+  "metrics": [
+    {
+      "id": "mobile-performance",
+      "value": "95/100",
+      "en": "Mobile homepage performance",
+      "ar": "أداء الرئيسية على الموبايل"
+    },
+    {
+      "id": "desktop-performance",
+      "value": "99/100",
+      "en": "Desktop homepage performance",
+      "ar": "أداء الرئيسية على الكمبيوتر"
+    },
+    {
+      "id": "image-transfer",
+      "value": "62.6%",
+      "en": "Four targeted image requests: 195,078 → 72,912 bytes",
+      "ar": "أربعة طلبات صور مستهدفة: من 195,078 إلى 72,912 بايت"
+    },
+    {
+      "id": "css-requests",
+      "value": "4 → 2",
+      "en": "Targeted render-blocking CSS requests",
+      "ar": "طلبات CSS المستهدفة المعيقة للعرض"
+    },
+    {
+      "id": "bundle-image-transfer",
+      "value": "72.7%",
+      "en": "Three bundle image requests: 151,598 → 41,316 bytes",
+      "ar": "ثلاثة طلبات صور باقات: من 151,598 إلى 41,316 بايت"
+    },
+    {
+      "id": "mobile-accessibility",
+      "value": "96/100",
+      "en": "Mobile homepage accessibility",
+      "ar": "إمكانية الوصول للرئيسية على الموبايل"
+    }
+  ],
+  "sections": [
+    {
+      "id": "storefront",
+      "en": "Storefront & mobile experience",
+      "ar": "واجهة المتجر وتجربة الموبايل",
+      "items": [
+        {
+          "id": "E01",
+          "en": {
+            "title": "Bring offers forward",
+            "before": "Earlier campaign artwork; listings without dedicated bundle prominence",
+            "change": "Offers and three dedicated bundle cards closer to start of browsing; titles, images, Discover Bundle, View All",
+            "value": "Earlier offer discovery"
+          },
+          "ar": {
+            "title": "إبراز العروض والباقات",
+            "before": "لم تكن الباقات بارزة في بداية التصفح.",
+            "change": "إعادة ترتيب العروض وعرض ثلاث بطاقات للباقات مع الصور والعناوين وأزرار الاكتشاف وعرض الكل.",
+            "value": "الوصول إلى العروض في وقت أبكر."
+          },
+          "media": [
+            {
+              "filename": "e01-storefront-bundles-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 477,
+              "height": 683,
+              "alt_en": "Storefront bundles — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "إبراز الباقات في واجهة المتجر — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e01-storefront-bundles-before.webp",
+              "side": "before",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-09-29",
+              "width": 477,
+              "height": 683,
+              "alt_en": "Storefront bundles — before (Original storefront screenshot / annotated detail)",
+              "alt_ar": "إبراز الباقات في واجهة المتجر — قبل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E02",
+          "en": {
+            "title": "Context-aware WhatsApp contact",
+            "before": "No dedicated floating contact control",
+            "change": "Persistent WhatsApp quick contact with product name/URL context when asking about an item",
+            "value": "Fewer steps to support"
+          },
+          "ar": {
+            "title": "التواصل عبر واتساب",
+            "before": "لم يكن هناك زر عائم مخصص للتواصل.",
+            "change": "إضافة زر تواصل سريع يتيح تمرير اسم المنتج ورابطه عند الاستفسار عنه.",
+            "value": "تقليل خطوات الوصول للدعم."
+          },
+          "media": [
+            {
+              "filename": "e02-whatsapp-contact-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 469,
+              "height": 378,
+              "alt_en": "Whatsapp contact — after (Illustrative archival reconstruction)",
+              "alt_ar": "التواصل عبر واتساب — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e02-whatsapp-contact-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 469,
+              "height": 378,
+              "alt_en": "Whatsapp contact — before (Illustrative archival reconstruction)",
+              "alt_ar": "التواصل عبر واتساب — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E03",
+          "en": {
+            "title": "Keep purchase controls visible",
+            "before": "WhatsApp label/button overlapped purchase area on mobile",
+            "change": "Reduced floating button and removed mobile label",
+            "value": "Clearer Buy Now access; compare placement only, not different products' performance"
+          },
+          "ar": {
+            "title": "إزالة تعارض زر التواصل مع الشراء",
+            "before": "كان زر واتساب ونصه يحجبان جزءًا من منطقة الشراء على الهاتف.",
+            "change": "تصغير الزر وإخفاء النص المصاحب على الهاتف.",
+            "value": "وضوح زر الشراء؛ المقارنة تخص موضع الزر فقط."
+          },
+          "media": [
+            {
+              "filename": "e03-whatsapp-purchase-overlap-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 498,
+              "height": 599,
+              "alt_en": "Whatsapp purchase overlap — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "معالجة تداخل واتساب مع الشراء — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e03-whatsapp-purchase-overlap-before.webp",
+              "side": "before",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-09-29",
+              "width": 498,
+              "height": 599,
+              "alt_en": "Whatsapp purchase overlap — before (Original storefront screenshot / annotated detail)",
+              "alt_ar": "معالجة تداخل واتساب مع الشراء — قبل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E04",
+          "en": {
+            "title": "Announcement bar",
+            "before": "Hidden or single-message announcement bar",
+            "change": "Rotating Arabic messages, icons, campaign copy and links to offers",
+            "value": "Visibility of offers/services"
+          },
+          "ar": {
+            "title": "شريط الإعلانات",
+            "before": "كان الشريط مخفيًا أو يعرض رسالة واحدة.",
+            "change": "إضافة رسائل عربية متناوبة وأيقونات وروابط للعروض وتحديث نصوص الحملات.",
+            "value": "إبراز الخدمات والعروض عند دخول المتجر."
+          },
+          "media": [
+            {
+              "filename": "e04-announcement-bar-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 510,
+              "height": 289,
+              "alt_en": "Announcement bar — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "شريط الإعلانات والعروض — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e04-announcement-bar-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 510,
+              "height": 289,
+              "alt_en": "Announcement bar — before (Illustrative archival reconstruction)",
+              "alt_ar": "شريط الإعلانات والعروض — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E05",
+          "en": {
+            "title": "Header logo refinement",
+            "before": "Oversized logo with excess whitespace",
+            "change": "Tighter crop and balanced size against navigation and shopping controls",
+            "value": "Better mobile space utilization"
+          },
+          "ar": {
+            "title": "ضبط شعار الهيدر",
+            "before": "مساحات بيضاء زائدة حول شعار كبير الحجم.",
+            "change": "قص الهوامش وضبط حجم الشعار مع عناصر التنقل والتسوق.",
+            "value": "استغلال مساحة الهاتف بصورة أفضل."
+          },
+          "media": [
+            {
+              "filename": "e05-header-logo-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 491,
+              "height": 281,
+              "alt_en": "Header logo — after (Illustrative archival reconstruction)",
+              "alt_ar": "تحسين شعار الهيدر — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e05-header-logo-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 491,
+              "height": 281,
+              "alt_en": "Header logo — before (Illustrative archival reconstruction)",
+              "alt_ar": "تحسين شعار الهيدر — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E15",
+          "en": {
+            "title": "Visual category navigation",
+            "before": "No comparable earlier capture",
+            "change": "Image-based homepage categories with navigation buttons",
+            "value": "Direct category discovery"
+          },
+          "ar": {
+            "title": "تصنيفات مرئية",
+            "before": "لا توجد لقطة سابقة مماثلة في التقرير.",
+            "change": "عرض تصنيفات مصورة في الصفحة الرئيسية مع أزرار التنقل.",
+            "value": "وصول مباشر للتصنيفات؛ توثيق بعد التعديل فقط."
+          },
+          "media": [
+            {
+              "filename": "e15-homepage-category-navigation-current.webp",
+              "side": "current",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 736,
+              "height": 678,
+              "alt_en": "Homepage category navigation — current (Original storefront screenshot / annotated detail)",
+              "alt_ar": "التصفح حسب التصنيف — بعد التعديل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E16",
+          "en": {
+            "title": "Mobile hero artwork",
+            "before": "Older mobile hero crop and redundant heading at one stage",
+            "change": "Mobile-friendly updated artwork crop and removed redundant heading",
+            "value": "Better visual introduction"
+          },
+          "ar": {
+            "title": "تحسين بنر الموبايل",
+            "before": "كان قص البنر السابق وعنوان إضافي يؤثران على العرض.",
+            "change": "ضبط قص البنر للموبايل وإزالة العنوان الزائد في المرحلة الموثقة.",
+            "value": "مقدمة بصرية أكثر اتساقًا."
+          },
+          "media": [
+            {
+              "filename": "e16-mobile-hero-banner-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 510,
+              "height": 234,
+              "alt_en": "Mobile hero banner — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "تحسين بانر الموبايل — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e16-mobile-hero-banner-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 510,
+              "height": 234,
+              "alt_en": "Mobile hero banner — before (Illustrative archival reconstruction)",
+              "alt_ar": "تحسين بانر الموبايل — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E17",
+          "en": {
+            "title": "Category product imagery",
+            "before": "Symbolic/composite category imagery",
+            "change": "Real product photography and responsive category tile layout",
+            "value": "Visual product recognition"
+          },
+          "ar": {
+            "title": "صور التصنيفات",
+            "before": "كانت الصور رمزية أو مركبة.",
+            "change": "استخدام صور حقيقية للمنتجات وتنسيق متجاوب لبطاقات التصنيفات.",
+            "value": "تسهيل التعرف على المنتجات."
+          },
+          "media": [
+            {
+              "filename": "e17-category-product-imagery-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 510,
+              "height": 355,
+              "alt_en": "Category product imagery — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "صور التصنيفات — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e17-category-product-imagery-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 510,
+              "height": 355,
+              "alt_en": "Category product imagery — before (Illustrative archival reconstruction)",
+              "alt_ar": "صور التصنيفات — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E18",
+          "en": {
+            "title": "Store service information",
+            "before": "No dedicated service strip at this location",
+            "change": "Authenticity, shipping, payment and support information strip",
+            "value": "Answer common purchasing questions"
+          },
+          "ar": {
+            "title": "إبراز معلومات الخدمات",
+            "before": "لم يكن هناك شريط خدمات مخصص في هذا الموضع.",
+            "change": "عرض معلومات الأصالة والشحن والدفع والدعم.",
+            "value": "توضيح معلومات تهم العميل قبل الشراء."
+          },
+          "media": [
+            {
+              "filename": "e18-shopping-service-strip-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 502,
+              "height": 258,
+              "alt_en": "Shopping service strip — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "شريط معلومات الخدمات — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e18-shopping-service-strip-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 502,
+              "height": 258,
+              "alt_en": "Shopping service strip — before (Illustrative archival reconstruction)",
+              "alt_ar": "شريط معلومات الخدمات — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "localization",
+      "en": "Saudi localization & pricing",
+      "ar": "التعريب والتسعير للسوق السعودي",
+      "items": [
+        {
+          "id": "E06",
+          "en": {
+            "title": "Saudi Riyal symbol",
+            "before": "Textual currency name beside prices",
+            "change": "Saudi Riyal symbol with consistent color/alignment in products, cart and filters",
+            "value": "Saudi market localization"
+          },
+          "ar": {
+            "title": "رمز الريال السعودي",
+            "before": "كان اسم العملة يظهر نصيًا بجانب الأسعار.",
+            "change": "استخدام رمز الريال وتوحيد لونه ومحاذاته في المنتجات والسلة والفلاتر.",
+            "value": "عرض أسعار متسق مع السوق السعودي."
+          },
+          "media": [
+            {
+              "filename": "e06-saudi-riyal-symbol-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 435,
+              "height": 297,
+              "alt_en": "Saudi riyal symbol — after (Illustrative archival reconstruction)",
+              "alt_ar": "رمز الريال السعودي — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e06-saudi-riyal-symbol-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 435,
+              "height": 297,
+              "alt_en": "Saudi riyal symbol — before (Illustrative archival reconstruction)",
+              "alt_ar": "رمز الريال السعودي — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E07",
+          "en": {
+            "title": "Compare-at pricing",
+            "before": "Compare-at price strike-through inconsistent after currency formatting",
+            "change": "Clear previous price strike-through and active price",
+            "value": "Easier discount recognition"
+          },
+          "ar": {
+            "title": "وضوح السعر السابق",
+            "before": "لم يكن الشطب على السعر السابق متسقًا بعد تغيير تنسيق العملة.",
+            "change": "ضبط الشطب على السعر السابق وإبراز السعر الفعلي.",
+            "value": "تسهيل فهم قيمة الخصم."
+          },
+          "media": [
+            {
+              "filename": "e07-compare-at-price-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 424,
+              "height": 293,
+              "alt_en": "Compare at price — after (Illustrative archival reconstruction)",
+              "alt_ar": "عرض السعر السابق — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e07-compare-at-price-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 424,
+              "height": 293,
+              "alt_en": "Compare at price — before (Illustrative archival reconstruction)",
+              "alt_ar": "عرض السعر السابق — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E08",
+          "en": {
+            "title": "Campaign price updates",
+            "before": "Campaign prices needed updates and comparison context",
+            "change": "16 prices updated with previous amounts visible; two already-better offers retained",
+            "value": "Transparent promotional pricing; historical campaign only"
+          },
+          "ar": {
+            "title": "إدارة أسعار الحملة",
+            "before": "احتاجت أسعار الحملة إلى التحديث وإظهار السعر السابق.",
+            "change": "تحديث 16 سعرًا مع إبراز السعر السابق، والإبقاء على عرضين أفضل بالفعل.",
+            "value": "وضوح التسعير الترويجي؛ توثيق تاريخي وليس الأسعار الحالية."
+          },
+          "media": []
+        },
+        {
+          "id": "E10",
+          "en": {
+            "title": "Arabic cart messaging",
+            "before": "English Return to Shop and inconsistent cart messaging",
+            "change": "Arabic cart, free-shipping and savings wording",
+            "value": "More readable journey; earlier side cart vs later cart page"
+          },
+          "ar": {
+            "title": "تعريب رسائل السلة",
+            "before": "ظهرت عبارة العودة للتسوق بالإنجليزية ورسائل غير متسقة.",
+            "change": "توحيد الصياغة العربية للسلة ورسائل الشحن والتوفير.",
+            "value": "تجربة عربية أوضح؛ اللقطتان لسلة جانبية وصفحة سلة مختلفتين."
+          },
+          "media": [
+            {
+              "filename": "e10-arabic-cart-messaging-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 468,
+              "height": 343,
+              "alt_en": "Arabic cart messaging — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "تعريب رسائل السلة — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e10-arabic-cart-messaging-before.webp",
+              "side": "before",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-09-29",
+              "width": 468,
+              "height": 343,
+              "alt_en": "Arabic cart messaging — before (Original storefront screenshot / annotated detail)",
+              "alt_ar": "تعريب رسائل السلة — قبل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E11",
+          "en": {
+            "title": "Coupon copy feedback",
+            "before": "Copy coupon action could display missing-translation string",
+            "change": "Arabic successful-copy confirmation",
+            "value": "Clear feedback on action"
+          },
+          "ar": {
+            "title": "تأكيد نسخ الكوبون",
+            "before": "قد يظهر مفتاح ترجمة مفقود عند نسخ الكوبون.",
+            "change": "عرض رسالة تأكيد النسخ بالعربية.",
+            "value": "تأكيد واضح لنجاح الإجراء."
+          },
+          "media": [
+            {
+              "filename": "e11-coupon-copy-feedback-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 483,
+              "height": 291,
+              "alt_en": "Coupon copy feedback — after (Illustrative archival reconstruction)",
+              "alt_ar": "تأكيد نسخ الكوبون — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e11-coupon-copy-feedback-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 483,
+              "height": 291,
+              "alt_en": "Coupon copy feedback — before (Illustrative archival reconstruction)",
+              "alt_ar": "تأكيد نسخ الكوبون — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E29",
+          "en": {
+            "title": "National Address wording",
+            "before": "Company label used for intended address details",
+            "change": "Consistent National Address wording across account, address and validation messages",
+            "value": "Clearer address entry; no claim of government address API integration"
+          },
+          "ar": {
+            "title": "صياغة العنوان الوطني",
+            "before": "استُخدم اسم الشركة في موضع مخصص لبيانات العنوان.",
+            "change": "توحيد تسمية العنوان الوطني في الحساب والعناوين ورسائل التحقق.",
+            "value": "وضوح إدخال العنوان؛ لا يتضمن ادعاء تكامل حكومي."
+          },
+          "media": [
+            {
+              "filename": "e29-national-address-label-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 486,
+              "height": 340,
+              "alt_en": "National address label — after (Illustrative archival reconstruction)",
+              "alt_ar": "تسمية العنوان الوطني — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e29-national-address-label-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 486,
+              "height": 340,
+              "alt_en": "National address label — before (Illustrative archival reconstruction)",
+              "alt_ar": "تسمية العنوان الوطني — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discovery",
+      "en": "Product discovery & filtering",
+      "ar": "اكتشاف المنتجات والفلاتر",
+      "items": [
+        {
+          "id": "E12",
+          "en": {
+            "title": "Availability and filter grouping",
+            "before": "Ambiguous stock labels and filter arrangement",
+            "change": "In stock/Sold out labels and filter grouping",
+            "value": "Clearer availability and discovery"
+          },
+          "ar": {
+            "title": "حالة المخزون وتنظيم الفلاتر",
+            "before": "تسميات المخزون غير واضحة وترتيب الفلاتر مربك.",
+            "change": "استخدام متوفر وغير متوفر وتنظيم الفلاتر في مجموعات.",
+            "value": "فهم التوفر والوصول للمنتج بسهولة."
+          },
+          "media": [
+            {
+              "filename": "e12-stock-filter-labels-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 469,
+              "height": 186,
+              "alt_en": "Stock filter labels — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "حالة المخزون والفلاتر — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e12-stock-filter-labels-before.webp",
+              "side": "before",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-09-29",
+              "width": 469,
+              "height": 186,
+              "alt_en": "Stock filter labels — before (Original storefront screenshot / annotated detail)",
+              "alt_ar": "حالة المخزون والفلاتر — قبل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E13",
+          "en": {
+            "title": "Availability-aware product action",
+            "before": "Inappropriate Add to Cart on unavailable product",
+            "change": "View Product action when purchase unavailable",
+            "value": "Avoid misleading purchase action"
+          },
+          "ar": {
+            "title": "زر مناسب لحالة المنتج",
+            "before": "كان زر الإضافة للسلة غير مناسب للمنتج غير المتوفر.",
+            "change": "عرض إجراء مشاهدة المنتج عندما لا يكون الشراء متاحًا.",
+            "value": "تجنب إجراء شراء مضلل."
+          },
+          "media": [
+            {
+              "filename": "e13-product-status-action-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 464,
+              "height": 313,
+              "alt_en": "Product status action — after (Illustrative archival reconstruction)",
+              "alt_ar": "زر الشراء حسب توفر المنتج — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e13-product-status-action-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 464,
+              "height": 313,
+              "alt_en": "Product status action — before (Illustrative archival reconstruction)",
+              "alt_ar": "زر الشراء حسب توفر المنتج — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E14",
+          "en": {
+            "title": "Product badge cleanup",
+            "before": "Duplicate best-seller/category badges",
+            "change": "Hide redundant category badge, retain useful discount indicators",
+            "value": "Cleaner cards"
+          },
+          "ar": {
+            "title": "تنظيم شارات المنتجات",
+            "before": "ظهرت شارات تصنيف أو الأكثر مبيعًا بصورة مكررة.",
+            "change": "إخفاء الشارة الزائدة والحفاظ على مؤشرات الخصم المفيدة.",
+            "value": "بطاقات منتجات أوضح."
+          },
+          "media": [
+            {
+              "filename": "e14-duplicate-product-badges-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 462,
+              "height": 355,
+              "alt_en": "Duplicate product badges — after (Illustrative archival reconstruction)",
+              "alt_ar": "إزالة شارات المنتجات المكررة — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e14-duplicate-product-badges-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 462,
+              "height": 355,
+              "alt_en": "Duplicate product badges — before (Illustrative archival reconstruction)",
+              "alt_ar": "إزالة شارات المنتجات المكررة — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E19",
+          "en": {
+            "title": "Price range filtering",
+            "before": "Unclear price filters; some incorrect product results",
+            "change": "Preset price ranges and clearer fields aligned with product results",
+            "value": "Browse by budget"
+          },
+          "ar": {
+            "title": "فلترة الأسعار",
+            "before": "كانت خيارات الأسعار غير واضحة وبعض القيم تُرجع نتائج غير مناسبة.",
+            "change": "نطاقات أسعار جاهزة وحقول أوضح تتوافق مع نتائج المنتجات.",
+            "value": "تسهيل التصفح حسب الميزانية."
+          },
+          "media": [
+            {
+              "filename": "e19-price-range-filter-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 479,
+              "height": 364,
+              "alt_en": "Price range filter — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "فلترة نطاق السعر — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e19-price-range-filter-before.webp",
+              "side": "before",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-09-29",
+              "width": 479,
+              "height": 364,
+              "alt_en": "Price range filter — before (Original storefront screenshot / annotated detail)",
+              "alt_ar": "فلترة نطاق السعر — قبل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E20",
+          "en": {
+            "title": "Removable filter chips",
+            "before": "Selected category not shown clearly; depended on reopening page",
+            "change": "Removable category chip, Clear All, update without full reload, retained filters on return",
+            "value": "Understand and control selected filters; do not claim measured update latency"
+          },
+          "ar": {
+            "title": "الفلاتر النشطة القابلة للإزالة",
+            "before": "لم يظهر التصنيف المختار بوضوح وكانت العودة تعتمد على إعادة فتح الصفحة.",
+            "change": "إظهار شارة التصنيف القابلة للإزالة وخيار مسح الكل والتحديث دون تحميل كامل والاحتفاظ بالفلاتر عند العودة.",
+            "value": "تحكم أوضح في الاختيارات؛ دون ادعاء زمن استجابة مقاس."
+          },
+          "media": [
+            {
+              "filename": "e20-removable-filter-chips-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 351,
+              "height": 294,
+              "alt_en": "Removable filter chips — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "الفلاتر القابلة للإزالة — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e20-removable-filter-chips-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 351,
+              "height": 294,
+              "alt_en": "Removable filter chips — before (Illustrative archival reconstruction)",
+              "alt_ar": "الفلاتر القابلة للإزالة — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E21",
+          "en": {
+            "title": "Direct campaign navigation",
+            "before": "Extra searching/scrolling to locate bundles",
+            "change": "Bundle categories/home tabs and offer links to relevant product area, individual product links preserved",
+            "value": "More direct campaign-to-product route"
+          },
+          "ar": {
+            "title": "روابط مباشرة للعروض",
+            "before": "كان الوصول للباقات يحتاج بحثًا أو تمريرًا إضافيًا.",
+            "change": "ربط تصنيفات الباقات وتبويبات الصفحة الرئيسية والعروض بمنطقة المنتجات المناسبة مع الحفاظ على روابط المنتجات.",
+            "value": "مسار أقصر من الحملة للمنتج."
+          },
+          "media": [
+            {
+              "filename": "e21-direct-offer-navigation-current.webp",
+              "side": "current",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "",
+              "width": 1050,
+              "height": 824,
+              "alt_en": "Direct offer navigation — current (Original storefront screenshot / annotated detail)",
+              "alt_ar": "الانتقال المباشر للعروض — بعد التعديل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bundles",
+      "en": "Product & bundle experience",
+      "ar": "تجربة المنتجات والباقات",
+      "items": [
+        {
+          "id": "E22",
+          "en": {
+            "title": "Expandable bundle information",
+            "before": "Horizontal tabs and long continuous descriptions",
+            "change": "Expandable bundle information sections near buying area",
+            "value": "Read details without overwhelming page"
+          },
+          "ar": {
+            "title": "تنظيم معلومات الباقات",
+            "before": "تبويبات أفقية ووصف طويل متصل.",
+            "change": "أقسام معلومات قابلة للتوسيع بالقرب من منطقة الشراء.",
+            "value": "قراءة التفاصيل دون ازدحام الصفحة."
+          },
+          "media": [
+            {
+              "filename": "e22-bundle-information-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 510,
+              "height": 505,
+              "alt_en": "Bundle information — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "تنظيم معلومات الباقات — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e22-bundle-information-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 510,
+              "height": 505,
+              "alt_en": "Bundle information — before (Illustrative archival reconstruction)",
+              "alt_ar": "تنظيم معلومات الباقات — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E23",
+          "en": {
+            "title": "Product suitability and copy",
+            "before": "Less tailored description and suitability information",
+            "change": "Who it is for, expanded descriptions, Related heading; reviews removed from bundle template",
+            "value": "Better understanding of product fit; old screenshot cannot prove each row absent"
+          },
+          "ar": {
+            "title": "تفاصيل الباقات وملاءمتها",
+            "before": "كان الوصف أقل تخصيصًا ومعلومات الملاءمة أقل وضوحًا.",
+            "change": "توسيع الوصف وتوضيح لمن تناسب الباقة وتعديل عنوان المنتجات ذات الصلة وإزالة المراجعات من قالب الباقات.",
+            "value": "فهم أفضل للباقة؛ الصورة القديمة لا تثبت غياب كل بند على حدة."
+          },
+          "media": [
+            {
+              "filename": "e23-bundle-suitability-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 506,
+              "height": 364,
+              "alt_en": "Bundle suitability — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "ملاءمة الباقة ومحتوياتها — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e23-bundle-suitability-before.webp",
+              "side": "before",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-09-29",
+              "width": 506,
+              "height": 364,
+              "alt_en": "Bundle suitability — before (Original storefront screenshot / annotated detail)",
+              "alt_ar": "ملاءمة الباقة ومحتوياتها — قبل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E24",
+          "en": {
+            "title": "Consistent gallery framing",
+            "before": "Portrait lip-product image did not match gallery frames",
+            "change": "Square-framed version for first bundle gallery only",
+            "value": "Consistent gallery; original individual product image unchanged"
+          },
+          "ar": {
+            "title": "توحيد إطار صور المعرض",
+            "before": "لم تتوافق الصورة الطولية لمنتج الشفاه مع إطار المعرض.",
+            "change": "إعداد نسخة مربعة للمعرض في الباقة الأولى فقط مع إبقاء صورة المنتج الفردية الأصلية.",
+            "value": "اتساق صور المعرض."
+          },
+          "media": [
+            {
+              "filename": "e24-lip-product-framing-after.webp",
+              "side": "after",
+              "evidence_type": "ASSET",
+              "evidence_label_en": "Archived asset representation",
+              "evidence_label_ar": "تمثيل لأصل صورة مؤرشف",
+              "date": "",
+              "width": 510,
+              "height": 690,
+              "alt_en": "Lip product framing — after (Archived asset representation)",
+              "alt_ar": "توحيد إطار صورة المنتج — بعد — تمثيل لأصل صورة مؤرشف"
+            },
+            {
+              "filename": "e24-lip-product-framing-before.webp",
+              "side": "before",
+              "evidence_type": "ASSET",
+              "evidence_label_en": "Archived asset representation",
+              "evidence_label_ar": "تمثيل لأصل صورة مؤرشف",
+              "date": "",
+              "width": 510,
+              "height": 690,
+              "alt_en": "Lip product framing — before (Archived asset representation)",
+              "alt_ar": "توحيد إطار صورة المنتج — قبل — تمثيل لأصل صورة مؤرشف"
+            }
+          ]
+        },
+        {
+          "id": "E25",
+          "en": {
+            "title": "Bundle gallery composition",
+            "before": "No matched earlier gallery screenshot",
+            "change": "Four images in gallery; thumbnails show bundle image and component items",
+            "value": "Understand what is included"
+          },
+          "ar": {
+            "title": "معرض مكونات الباقة",
+            "before": "لا توجد لقطة سابقة مطابقة للمعرض.",
+            "change": "عرض أربع صور توضح الباقة ومكوناتها في الصور المصغرة.",
+            "value": "فهم ما تتضمنه الباقة."
+          },
+          "media": [
+            {
+              "filename": "e25-bundle-gallery-current.webp",
+              "side": "current",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 704,
+              "height": 844,
+              "alt_en": "Bundle gallery — current (Original storefront screenshot / annotated detail)",
+              "alt_ar": "معرض مكونات الباقة — بعد التعديل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cart",
+      "en": "Cart & promotions",
+      "ar": "السلة والعروض والهدايا",
+      "items": [
+        {
+          "id": "E09",
+          "en": {
+            "title": "Shipping progress messaging",
+            "before": "Long free-shipping messages",
+            "change": "Concise remaining-amount wording and progress bar",
+            "value": "Clearer historical shipping target; example SAR 199, later campaign SAR 299; not current offer"
+          },
+          "ar": {
+            "title": "رسائل تقدم الشحن المجاني",
+            "before": "كانت رسائل الشحن المجاني طويلة.",
+            "change": "اختصار رسالة المبلغ المتبقي وإضافة مؤشر تقدم.",
+            "value": "وضوح شروط الحملة التاريخية؛ لا يعبر عن سياسة الشحن الحالية."
+          },
+          "media": [
+            {
+              "filename": "e09-free-shipping-progress-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 491,
+              "height": 286,
+              "alt_en": "Free shipping progress — after (Illustrative archival reconstruction)",
+              "alt_ar": "رسائل الشحن المجاني التاريخية — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e09-free-shipping-progress-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 491,
+              "height": 286,
+              "alt_en": "Free shipping progress — before (Illustrative archival reconstruction)",
+              "alt_ar": "رسائل الشحن المجاني التاريخية — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E26",
+          "en": {
+            "title": "Automatic gift and total presentation",
+            "before": "Gift representation and notional value could confuse cart totals",
+            "change": "Automatic zero-price gift, clear badge; exclude notional gift value from displayed original total/savings",
+            "value": "Clearer order total; screenshots show different carts, not price comparison"
+          },
+          "ar": {
+            "title": "إضافة الهدية وحسابات السلة",
+            "before": "كان تمثيل الهدية وقيمتها الاسمية قد يربك المبلغ والتوفير.",
+            "change": "إضافة هدية تلقائية بسعر صفر وشارة واضحة واستبعاد قيمتها الاسمية من السعر الأصلي والتوفير المعروض.",
+            "value": "وضوح المبلغ النهائي؛ اللقطتان لسلتين مختلفتين."
+          },
+          "media": [
+            {
+              "filename": "e26-automatic-gift-totals-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 486,
+              "height": 332,
+              "alt_en": "Automatic gift totals — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "الهدايا التلقائية وإجمالي السلة — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e26-automatic-gift-totals-before.webp",
+              "side": "before",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-09-29",
+              "width": 486,
+              "height": 332,
+              "alt_en": "Automatic gift totals — before (Original storefront screenshot / annotated detail)",
+              "alt_ar": "الهدايا التلقائية وإجمالي السلة — قبل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E27",
+          "en": {
+            "title": "Gift-specific cart controls",
+            "before": "Gift looked like editable normal item or zero-value discount",
+            "change": "Free Gift badge, no quantity/delete controls or confusing zero-value discount lines",
+            "value": "Prevent confusing edits in UI; do not claim server-side enforcement without code audit"
+          },
+          "ar": {
+            "title": "عناصر التحكم الخاصة بالهدية",
+            "before": "ظهرت الهدية كعنصر عادي قابل للتعديل أو بخصم صفري مربك.",
+            "change": "إظهار شارة هدية مجانية وإخفاء التحكم في الكمية والحذف وسطور الخصم الصفرية المربكة.",
+            "value": "تجنب الالتباس في الواجهة؛ لا يثبت ذلك تحققًا على الخادم."
+          },
+          "media": [
+            {
+              "filename": "e27-gift-item-controls-after.webp",
+              "side": "after",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 175,
+              "height": 145,
+              "alt_en": "Gift item controls — after (Illustrative archival reconstruction)",
+              "alt_ar": "تمييز الهدية وضوابطها — بعد — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e27-gift-item-controls-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 175,
+              "height": 145,
+              "alt_en": "Gift item controls — before (Illustrative archival reconstruction)",
+              "alt_ar": "تمييز الهدية وضوابطها — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        },
+        {
+          "id": "E28",
+          "en": {
+            "title": "Included gift bag",
+            "before": "Included bag not indicated in bundle line",
+            "change": "+ Free gift bag and separate campaign rule for qualifying orders from SAR 299",
+            "value": "Clarify included promotion; historical campaign only"
+          },
+          "ar": {
+            "title": "إظهار شنطة الهدية",
+            "before": "لم يكن سطر الباقة يوضح الشنطة المرفقة.",
+            "change": "إضافة نص شنطة هدية مجانية وقاعدة مستقلة للطلبات المؤهلة خلال الحملة السابقة.",
+            "value": "وضوح محتويات العرض؛ ليس عرضًا حاليًا."
+          },
+          "media": [
+            {
+              "filename": "e28-included-gift-bag-after.webp",
+              "side": "after",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 479,
+              "height": 333,
+              "alt_en": "Included gift bag — after (Original storefront screenshot / annotated detail)",
+              "alt_ar": "إظهار الحقيبة المجانية — بعد — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            },
+            {
+              "filename": "e28-included-gift-bag-before.webp",
+              "side": "before",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "",
+              "width": 479,
+              "height": 333,
+              "alt_en": "Included gift bag — before (Illustrative archival reconstruction)",
+              "alt_ar": "إظهار الحقيبة المجانية — قبل — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restock",
+      "en": "Back-in-stock request",
+      "ar": "طلب إشعار عند توفر المنتج",
+      "items": [
+        {
+          "id": "E38",
+          "en": {
+            "title": "Back-in-stock request",
+            "before": "No purchase path for unavailable product",
+            "change": "Notify me when available CTA, email form and product-linked follow-up request documented",
+            "value": "Retain interest; not verified production availability or end-to-end restock-email sending"
+          },
+          "ar": {
+            "title": "طلب إشعار عند توفر المنتج",
+            "before": "لا يوجد مسار شراء لمنتج غير متوفر.",
+            "change": "توثيق زر إشعار عند التوفر ونموذج بريد وطلب متابعة مرتبط بالمنتج.",
+            "value": "الحفاظ على اهتمام العميل؛ نشر الميزة وإرسال البريد بعد توفر المنتج غير متحقق منهما."
+          },
+          "media": [
+            {
+              "filename": "e38-restock-request-step-1.webp",
+              "side": "step-1",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "2026-11-15",
+              "width": 1024,
+              "height": 210,
+              "alt_en": "Restock request — step 1 (Illustrative archival reconstruction)",
+              "alt_ar": "طلب الإشعار عند توفر المنتج — الخطوة الأولى — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            },
+            {
+              "filename": "e38-restock-request-step-2.webp",
+              "side": "step-2",
+              "evidence_type": "R",
+              "evidence_label_en": "Illustrative archival reconstruction",
+              "evidence_label_ar": "إعادة تمثيل توضيحية من نسخة مؤرشفة",
+              "date": "2026-11-15",
+              "width": 1024,
+              "height": 412,
+              "alt_en": "Restock request — step 2 (Illustrative archival reconstruction)",
+              "alt_ar": "طلب الإشعار عند توفر المنتج — الخطوة الثانية — إعادة تمثيل توضيحية من نسخة مؤرشفة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessibility",
+      "en": "Content & accessibility",
+      "ar": "المحتوى وإمكانية الوصول",
+      "items": [
+        {
+          "id": "E30",
+          "en": {
+            "title": "On-demand video loading",
+            "before": "Initial loading of five videos",
+            "change": "Poster previews, play controls, load on selection and close/stop on exit",
+            "value": "Retain content with lower initial media burden"
+          },
+          "ar": {
+            "title": "تحميل الفيديو عند الطلب",
+            "before": "كانت خمسة فيديوهات تُحمّل مبدئيًا.",
+            "change": "استبدال التحميل المبدئي بصور معاينة وأزرار تشغيل وتحميل الفيديو عند الاختيار وإيقافه عند الإغلاق.",
+            "value": "الحفاظ على المحتوى مع تقليل عبء التحميل الأولي."
+          },
+          "media": [
+            {
+              "filename": "e30-on-demand-video-posters-current.webp",
+              "side": "current",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-05",
+              "width": 976,
+              "height": 417,
+              "alt_en": "On demand video posters — current (Original storefront screenshot / annotated detail)",
+              "alt_ar": "تحميل الفيديو عند الطلب — بعد التعديل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E31",
+          "en": {
+            "title": "Instagram navigation",
+            "before": "Social links and transitions needed correction",
+            "change": "Instagram section links and automatic image transitions corrected",
+            "value": "Appropriate navigation and browsing; no static proof of motion"
+          },
+          "ar": {
+            "title": "روابط إنستجرام",
+            "before": "احتاجت الروابط وانتقالات الصور إلى التصحيح.",
+            "change": "تصحيح روابط قسم إنستجرام وانتقالات الصور التلقائية.",
+            "value": "تنقل مناسب؛ الصورة الثابتة لا تثبت الحركة."
+          },
+          "media": [
+            {
+              "filename": "e31-instagram-section-current.webp",
+              "side": "current",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "",
+              "width": 1050,
+              "height": 251,
+              "alt_en": "Instagram section — current (Original storefront screenshot / annotated detail)",
+              "alt_ar": "قسم إنستغرام — بعد التعديل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        },
+        {
+          "id": "E32",
+          "en": {
+            "title": "Accessible storefront controls",
+            "before": "Icon-only controls, contrast, focus, touch and zoom issues",
+            "change": "Accessible names/alt text, touch targets, contrast, keyboard focus, mobile zoom",
+            "value": "More accessible interaction, not WCAG certification"
+          },
+          "ar": {
+            "title": "تحسين إمكانية الوصول",
+            "before": "مشكلات في أسماء الأزرار الأيقونية والتباين والتركيز ومساحات اللمس والتكبير.",
+            "change": "تحسين الأسماء والنصوص البديلة والتباين والتركيز ومساحات اللمس والتكبير على الهاتف.",
+            "value": "تفاعل أسهل؛ دون ادعاء شهادة WCAG."
+          },
+          "media": [
+            {
+              "filename": "e32-accessible-controls-current.webp",
+              "side": "current",
+              "evidence_type": "O",
+              "evidence_label_en": "Original storefront screenshot / annotated detail",
+              "evidence_label_ar": "لقطة أصلية من المتجر / تفصيل موضح بعلامات",
+              "date": "2026-11-12",
+              "width": 1050,
+              "height": 585,
+              "alt_en": "Accessible controls — current (Original storefront screenshot / annotated detail)",
+              "alt_ar": "تحسين إمكانية الوصول — بعد التعديل — لقطة أصلية من المتجر / تفصيل موضح بعلامات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "en": "Engineering & performance",
+      "ar": "الهندسة وتحسين الأداء",
+      "items": [
+        {
+          "id": "E33",
+          "en": {
+            "title": "Responsive image optimization",
+            "before": "Larger mobile bundle/banner asset delivery",
+            "change": "Responsive image delivery; targeted bundle image transfer reduction and banner optimization",
+            "value": "Lower transferred bytes; see metric scope below"
+          },
+          "ar": {
+            "title": "تحسين تحميل الصور",
+            "before": "كانت طلبات صور الباقات والبنر أكبر على الهاتف.",
+            "change": "ضبط الصور المتجاوبة وتقليل حجم نقل صور الباقات والبنر المستهدفة.",
+            "value": "تقليل حجم النقل في الطلبات المحددة، وليس الموقع بأكمله."
+          },
+          "media": [
+            {
+              "filename": "e33-bundle-image-1-after.webp",
+              "side": "after",
+              "evidence_type": "ASSET",
+              "evidence_label_en": "Archived asset representation",
+              "evidence_label_ar": "تمثيل لأصل صورة مؤرشف",
+              "date": "2026-11-05",
+              "width": 252,
+              "height": 253,
+              "alt_en": "Bundle image 1 — after (Archived asset representation)",
+              "alt_ar": "صور الباقات المحسنة — بعد — تمثيل لأصل صورة مؤرشف"
+            },
+            {
+              "filename": "e33-bundle-image-1-before.webp",
+              "side": "before",
+              "evidence_type": "ASSET",
+              "evidence_label_en": "Archived asset representation",
+              "evidence_label_ar": "تمثيل لأصل صورة مؤرشف",
+              "date": "2026-11-05",
+              "width": 252,
+              "height": 253,
+              "alt_en": "Bundle image 1 — before (Archived asset representation)",
+              "alt_ar": "صور الباقات المحسنة — قبل — تمثيل لأصل صورة مؤرشف"
+            },
+            {
+              "filename": "e33-bundle-image-2-after.webp",
+              "side": "after",
+              "evidence_type": "ASSET",
+              "evidence_label_en": "Archived asset representation",
+              "evidence_label_ar": "تمثيل لأصل صورة مؤرشف",
+              "date": "2026-11-05",
+              "width": 252,
+              "height": 253,
+              "alt_en": "Bundle image 2 — after (Archived asset representation)",
+              "alt_ar": "صور الباقات المحسنة — بعد — تمثيل لأصل صورة مؤرشف"
+            },
+            {
+              "filename": "e33-bundle-image-2-before.webp",
+              "side": "before",
+              "evidence_type": "ASSET",
+              "evidence_label_en": "Archived asset representation",
+              "evidence_label_ar": "تمثيل لأصل صورة مؤرشف",
+              "date": "2026-11-05",
+              "width": 252,
+              "height": 253,
+              "alt_en": "Bundle image 2 — before (Archived asset representation)",
+              "alt_ar": "صور الباقات المحسنة — قبل — تمثيل لأصل صورة مؤرشف"
+            },
+            {
+              "filename": "e33-bundle-image-3-after.webp",
+              "side": "after",
+              "evidence_type": "ASSET",
+              "evidence_label_en": "Archived asset representation",
+              "evidence_label_ar": "تمثيل لأصل صورة مؤرشف",
+              "date": "2026-11-05",
+              "width": 252,
+              "height": 253,
+              "alt_en": "Bundle image 3 — after (Archived asset representation)",
+              "alt_ar": "صور الباقات المحسنة — بعد — تمثيل لأصل صورة مؤرشف"
+            },
+            {
+              "filename": "e33-bundle-image-3-before.webp",
+              "side": "before",
+              "evidence_type": "ASSET",
+              "evidence_label_en": "Archived asset representation",
+              "evidence_label_ar": "تمثيل لأصل صورة مؤرشف",
+              "date": "2026-11-05",
+              "width": 252,
+              "height": 253,
+              "alt_en": "Bundle image 3 — before (Archived asset representation)",
+              "alt_ar": "صور الباقات المحسنة — قبل — تمثيل لأصل صورة مؤرشف"
+            }
+          ]
+        },
+        {
+          "id": "E34",
+          "en": {
+            "title": "Render-blocking CSS",
+            "before": "Four targeted render-blocking CSS requests",
+            "change": "Merge/inline small styles maintaining order; targeted requests 4 → 2 on Arabic homepage",
+            "value": "Reduce targeted startup requests, not total CSS or guaranteed timing saving"
+          },
+          "ar": {
+            "title": "تقليل طلبات CSS المعيقة للعرض",
+            "before": "أربعة طلبات CSS مستهدفة تعيق العرض.",
+            "change": "دمج أو تضمين الأنماط الصغيرة مع الحفاظ على ترتيبها، وتقليل الطلبات المستهدفة من أربعة إلى اثنين في الرئيسية العربية.",
+            "value": "تقليل الطلبات المستهدفة عند بدء التحميل."
+          },
+          "media": []
+        },
+        {
+          "id": "E35",
+          "en": {
+            "title": "Hero resource priority",
+            "before": "Competing banner variants and priority",
+            "change": "Prioritize first image and avoid simultaneous device-inappropriate banner loads",
+            "value": "Better initial resource prioritization"
+          },
+          "ar": {
+            "title": "أولوية تحميل البنر",
+            "before": "كانت نسخ البنر المختلفة تتنافس على التحميل.",
+            "change": "إعطاء الأولوية للصورة الأولى وتجنب تحميل نسخ غير مناسبة للجهاز في الوقت نفسه.",
+            "value": "ترتيب أفضل لأولويات الموارد."
+          },
+          "media": []
+        },
+        {
+          "id": "E36",
+          "en": {
+            "title": "Reduce startup work",
+            "before": "Unnecessary startup video/effects/font work",
+            "change": "Defer offscreen content/effects, remove unused requests, reduce synchronous startup work",
+            "value": "Lighter startup work; exact file details not in report"
+          },
+          "ar": {
+            "title": "تقليل العمل عند بدء التحميل",
+            "before": "موارد فيديو وتأثيرات وخطوط غير لازمة عند بدء التحميل.",
+            "change": "تأجيل العمل خارج الشاشة وتقليل الطلبات غير المستخدمة والعمل المتزامن.",
+            "value": "تقليل عبء البداية دون ادعاء تفاصيل ملفات غير موثقة."
+          },
+          "media": []
+        },
+        {
+          "id": "E37",
+          "en": {
+            "title": "Arabic search startup",
+            "before": "Unsupported Arabic predictive search request at startup",
+            "change": "Reuse existing search instead of initiating unsupported request",
+            "value": "Correct startup behavior; not proof of all-query search success"
+          },
+          "ar": {
+            "title": "معالجة بدء البحث العربي",
+            "before": "طلب بحث تنبؤي غير مدعوم عند بدء التحميل بالعربية.",
+            "change": "إعادة استخدام البحث الموجود بدل بدء الطلب غير المدعوم.",
+            "value": "سلوك بدء تحميل أفضل؛ لا يثبت نجاح جميع استعلامات البحث."
+          },
+          "media": []
+        }
+      ]
+    }
+  ],
+  "performance_evidence": [
+    {
+      "filename": "perf-2026-11-05-perf-mobile-79-before.webp",
+      "side": "before",
+      "evidence_type": "LAB",
+      "evidence_label_en": "Dated lab-test screenshot",
+      "evidence_label_ar": "لقطة قياس معملي مؤرخ",
+      "date": "2026-11-05",
+      "width": 692,
+      "height": 424,
+      "alt_en": "2026 11 05 perf mobile 79 — before (Dated lab-test screenshot)",
+      "alt_ar": "أداء الموبايل 79 — قبل — لقطة قياس معملي مؤرخ"
+    },
+    {
+      "filename": "perf-2026-11-05-perf-mobile-81-after.webp",
+      "side": "after",
+      "evidence_type": "LAB",
+      "evidence_label_en": "Dated lab-test screenshot",
+      "evidence_label_ar": "لقطة قياس معملي مؤرخ",
+      "date": "2026-11-05",
+      "width": 860,
+      "height": 514,
+      "alt_en": "2026 11 05 perf mobile 81 — after (Dated lab-test screenshot)",
+      "alt_ar": "أداء الموبايل 81 — بعد — لقطة قياس معملي مؤرخ"
+    },
+    {
+      "filename": "perf-2026-11-08-perf-mobile-95-current.webp",
+      "side": "current",
+      "evidence_type": "LAB",
+      "evidence_label_en": "Dated lab-test screenshot",
+      "evidence_label_ar": "لقطة قياس معملي مؤرخ",
+      "date": "2026-11-08",
+      "width": 790,
+      "height": 466,
+      "alt_en": "2026 11 08 perf mobile 95 — current (Dated lab-test screenshot)",
+      "alt_ar": "أداء الموبايل 95 — بعد التعديل — لقطة قياس معملي مؤرخ"
+    },
+    {
+      "filename": "perf-2026-11-08-perf-mobile-63-current.webp",
+      "side": "current",
+      "evidence_type": "LAB",
+      "evidence_label_en": "Dated lab-test screenshot",
+      "evidence_label_ar": "لقطة قياس معملي مؤرخ",
+      "date": "2026-11-08",
+      "width": 1735,
+      "height": 1388,
+      "alt_en": "2026 11 08 perf mobile 63 — current (Dated lab-test screenshot)",
+      "alt_ar": "أداء الموبايل 63 — بعد التعديل — لقطة قياس معملي مؤرخ"
+    },
+    {
+      "filename": "perf-2026-11-09-perf-mobile-95-current.webp",
+      "side": "current",
+      "evidence_type": "LAB",
+      "evidence_label_en": "Dated lab-test screenshot",
+      "evidence_label_ar": "لقطة قياس معملي مؤرخ",
+      "date": "2026-11-09",
+      "width": 1240,
+      "height": 568,
+      "alt_en": "2026 11 09 perf mobile 95 — current (Dated lab-test screenshot)",
+      "alt_ar": "أداء الموبايل 95 — بعد التعديل — لقطة قياس معملي مؤرخ"
+    },
+    {
+      "filename": "perf-2026-11-09-perf-desktop-99-current.webp",
+      "side": "current",
+      "evidence_type": "LAB",
+      "evidence_label_en": "Dated lab-test screenshot",
+      "evidence_label_ar": "لقطة قياس معملي مؤرخ",
+      "date": "2026-11-09",
+      "width": 1274,
+      "height": 568,
+      "alt_en": "2026 11 09 perf desktop 99 — current (Dated lab-test screenshot)",
+      "alt_ar": "أداء الكمبيوتر 99 — بعد التعديل — لقطة قياس معملي مؤرخ"
+    }
+  ],
+  "performance_note": {
+    "en": "Homepage PageSpeed Insights snapshots on 9 November 2026: 95 mobile and 99 desktop. Earlier results varied; no field data was available. Image reductions refer only to selected requests, not full-page size. No sales or conversion uplift is established.",
+    "ar": "سجل فحص PageSpeed Insights للصفحة الرئيسية في 9 نوفمبر 2026 أداء 95 للموبايل و99 للكمبيوتر. تباينت القياسات السابقة ولم تتوفر بيانات ميدانية. نسب تقليل الحجم تخص الطلبات المستهدفة فقط وليست حجم الصفحة بالكامل. لا توجد نتائج موثقة لزيادة المبيعات أو التحويلات."
+  },
+  "service": {
+    "en": {
+      "title": "Shopify Development & Store Optimization",
+      "description": "Theme customization, storefront UX, localized shopping experiences, product and collection improvements, promotional and cart behavior, performance optimization and ongoing technical maintenance."
+    },
+    "ar": {
+      "title": "تطوير وتحسين متاجر Shopify",
+      "description": "تخصيص القوالب وتحسين تجربة التسوق والتعريب وعرض المنتجات والتصنيفات وتجربة العروض والسلة، وتحسين الأداء والصيانة التقنية المستمرة."
+    }
+  },
+  "hero_asset": {
+    "filename": "e01-bundle-storefront-cover.webp",
+    "width": 396,
+    "height": 634
+  }
+}

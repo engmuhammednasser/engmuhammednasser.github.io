@@ -10,6 +10,7 @@ const productionRuntimeAssets = [
   "scripts/armadillo-studio-screenshots.js",
   "scripts/blog.css",
   "scripts/blog-copy.js",
+  "scripts/embryolisse-case-study.css",
   "scripts/case-study-screenshots.js",
   "scripts/kuwait-arc-screenshots.js",
   "scripts/mobile-navigation.js",

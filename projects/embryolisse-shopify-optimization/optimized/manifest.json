@@ -1,0 +1,56 @@
+{
+  "pipelineVersion": 4,
+  "source": "projects/embryolisse-shopify-optimization/e01-bundle-storefront-cover.webp",
+  "sourceBytes": 47268,
+  "sourceWidth": 396,
+  "sourceHeight": 634,
+  "policy": {
+    "widths": [
+      480,
+      800
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ],
+    "preserveAspectRatio": true,
+    "noUpscaling": true,
+    "maxBytes": 150000,
+    "quality": {
+      "avif": {
+        "initial": 55,
+        "minimum": 35
+      },
+      "webp": {
+        "initial": 68,
+        "minimum": 30
+      }
+    }
+  },
+  "variants": {
+    "thumb-480.avif": {
+      "width": 396,
+      "height": 634,
+      "bytes": 15406,
+      "quality": 55
+    },
+    "thumb-480.webp": {
+      "width": 396,
+      "height": 634,
+      "bytes": 16118,
+      "quality": 68
+    },
+    "thumb-800.avif": {
+      "width": 396,
+      "height": 634,
+      "bytes": 15406,
+      "quality": 55
+    },
+    "thumb-800.webp": {
+      "width": 396,
+      "height": 634,
+      "bytes": 16118,
+      "quality": 68
+    }
+  }
+}
