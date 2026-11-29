@@ -39,6 +39,47 @@
   ],
   "projects": [
     {
+      "id": "embryolisse-shopify-optimization",
+      "slug": "embryolisse-shopify-optimization",
+      "category": "ecommerce",
+      "featured": true,
+      "title": {
+        "en": "Embryolisse Saudi Arabia — Shopify Store Optimization",
+        "ar": "إمبريوليس السعودية — تطوير وتحسين متجر Shopify"
+      },
+      "description": {
+        "en": "Ongoing improvements to an existing skincare storefront, covering product discovery, Arabic localization, promotional and cart experiences, accessibility and performance.",
+        "ar": "تطوير متجر قائم للعناية بالبشرة، مع تحسين اكتشاف المنتجات والتعريب وتجربة العروض والسلة وإمكانية الوصول والأداء."
+      },
+      "eyebrow": {
+        "en": "Shopify • E-commerce Optimization • Saudi Arabia",
+        "ar": "Shopify • تطوير وتحسين المتاجر الإلكترونية • السعودية"
+      },
+      "technologies": [
+        "Shopify",
+        "Liquid",
+        "CSS",
+        "JavaScript"
+      ],
+      "thumbnail": {
+        "original": "/projects/embryolisse-shopify-optimization/e01-bundle-storefront-cover.webp",
+        "avif480": "/projects/embryolisse-shopify-optimization/optimized/thumb-480.avif",
+        "avif800": "/projects/embryolisse-shopify-optimization/optimized/thumb-800.avif",
+        "webp480": "/projects/embryolisse-shopify-optimization/optimized/thumb-480.webp",
+        "webp800": "/projects/embryolisse-shopify-optimization/optimized/thumb-800.webp",
+        "width": 396,
+        "height": 634,
+        "aspectRatio": 0.6246056782334385
+      },
+      "caseStudy": {
+        "en": "/work/embryolisse-shopify-optimization/",
+        "ar": "/ar/work/embryolisse-shopify-optimization/"
+      },
+      "liveUrl": "https://embryolisse-sa.com/",
+      "availability": "case-study+live",
+      "status": "published"
+    },
+    {
       "id": "shipping-delivery-operations-platform",
       "slug": "shipping-delivery-operations-platform",
       "category": "platforms",

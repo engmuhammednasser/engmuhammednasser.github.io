@@ -163,7 +163,7 @@
           "nav": 2,
           "main": 1,
           "footer": 1,
-          "section": 8
+          "section": 9
         },
         "headings": [
           1,
@@ -181,6 +181,7 @@
           2,
           2,
           2,
+          2,
           2
         ],
         "images": {
@@ -189,13 +190,13 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 23,
+        "links": 25,
         "buttons": 2,
         "labeledButtons": 2,
         "forms": 0,
         "labels": 0,
         "skipLink": true,
-        "focusVisible": false,
+        "focusVisible": true,
         "workFilters": 0,
         "loadMore": 0,
         "externalLinksWithoutSafeRel": 0
@@ -242,7 +243,7 @@
           "nav": 2,
           "main": 1,
           "footer": 1,
-          "section": 8
+          "section": 9
         },
         "headings": [
           1,
@@ -260,6 +261,7 @@
           2,
           2,
           2,
+          2,
           2
         ],
         "images": {
@@ -268,13 +270,13 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 23,
+        "links": 25,
         "buttons": 2,
         "labeledButtons": 2,
         "forms": 0,
         "labels": 0,
         "skipLink": true,
-        "focusVisible": false,
+        "focusVisible": true,
         "workFilters": 0,
         "loadMore": 0,
         "externalLinksWithoutSafeRel": 0
@@ -3010,7 +3012,7 @@
           "nav": 2,
           "main": 1,
           "footer": 1,
-          "section": 5
+          "section": 6
         },
         "headings": [
           1,
@@ -3025,6 +3027,7 @@
           3,
           3,
           2,
+          2,
           2
         ],
         "images": {
@@ -3033,13 +3036,13 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 31,
+        "links": 33,
         "buttons": 2,
         "labeledButtons": 2,
         "forms": 0,
         "labels": 0,
         "skipLink": true,
-        "focusVisible": false,
+        "focusVisible": true,
         "workFilters": 0,
         "loadMore": 0,
         "externalLinksWithoutSafeRel": 0
@@ -3086,7 +3089,7 @@
           "nav": 2,
           "main": 1,
           "footer": 1,
-          "section": 8
+          "section": 9
         },
         "headings": [
           1,
@@ -3129,6 +3132,7 @@
           3,
           3,
           3,
+          2,
           2
         ],
         "images": {
@@ -3137,13 +3141,13 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 38,
+        "links": 40,
         "buttons": 2,
         "labeledButtons": 2,
         "forms": 0,
         "labels": 0,
         "skipLink": true,
-        "focusVisible": false,
+        "focusVisible": true,
         "workFilters": 0,
         "loadMore": 0,
         "externalLinksWithoutSafeRel": 0
@@ -3470,7 +3474,7 @@
           "nav": 2,
           "main": 1,
           "footer": 1,
-          "section": 5
+          "section": 6
         },
         "headings": [
           1,
@@ -3485,6 +3489,7 @@
           3,
           2,
           2,
+          2,
           2
         ],
         "images": {
@@ -3493,13 +3498,13 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 32,
+        "links": 34,
         "buttons": 2,
         "labeledButtons": 2,
         "forms": 0,
         "labels": 0,
         "skipLink": true,
-        "focusVisible": false,
+        "focusVisible": true,
         "workFilters": 0,
         "loadMore": 0,
         "externalLinksWithoutSafeRel": 0
@@ -4731,6 +4736,119 @@
       "file": "ar/work/edusmart-system/index.html"
     },
     {
+      "route": "/ar/work/embryolisse-shopify-optimization/",
+      "locale": "ar",
+      "canonicalURL": "https://engmuhammednasser.github.io/ar/work/embryolisse-shopify-optimization/",
+      "indexable": true,
+      "pageType": "case-study",
+      "enEquivalent": "/work/embryolisse-shopify-optimization/",
+      "arEquivalent": "/ar/work/embryolisse-shopify-optimization/",
+      "title": {
+        "value": "إمبريوليس السعودية — تطوير وتحسين متجر Shopify | محمد ناصر",
+        "source": "static-html"
+      },
+      "description": {
+        "value": "تطوير متجر قائم للعناية بالبشرة، مع تحسين اكتشاف المنتجات والتعريب وتجربة العروض والسلة وإمكانية الوصول والأداء.",
+        "source": "static-html"
+      },
+      "ogImage": "https://engmuhammednasser.github.io/projects/embryolisse-shopify-optimization/social-preview.jpg",
+      "metadata": {
+        "ogTitle": "إمبريوليس السعودية — تطوير وتحسين متجر Shopify | محمد ناصر",
+        "ogDescription": "تطوير متجر قائم للعناية بالبشرة، مع تحسين اكتشاف المنتجات والتعريب وتجربة العروض والسلة وإمكانية الوصول والأداء.",
+        "ogUrl": "https://engmuhammednasser.github.io/ar/work/embryolisse-shopify-optimization/",
+        "ogType": "website",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "إمبريوليس السعودية — تطوير وتحسين متجر Shopify | محمد ناصر",
+        "twitterDescription": "تطوير متجر قائم للعناية بالبشرة، مع تحسين اكتشاف المنتجات والتعريب وتجربة العروض والسلة وإمكانية الوصول والأداء.",
+        "twitterImage": "https://engmuhammednasser.github.io/projects/embryolisse-shopify-optimization/social-preview.jpg",
+        "robots": null,
+        "hreflangCount": 3,
+        "structuredDataCount": 2
+      },
+      "accessibility": {
+        "landmarks": {
+          "header": 1,
+          "nav": 3,
+          "main": 1,
+          "footer": 1,
+          "section": 13
+        },
+        "headings": [
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "images": {
+          "total": 72,
+          "meaningfulAlt": 72,
+          "emptyAlt": 0,
+          "missingAlt": 0
+        },
+        "links": 32,
+        "buttons": 72,
+        "labeledButtons": 72,
+        "forms": 0,
+        "labels": 0,
+        "skipLink": true,
+        "focusVisible": false,
+        "workFilters": 0,
+        "loadMore": 0,
+        "externalLinksWithoutSafeRel": 0
+      },
+      "language": {
+        "lang": "ar",
+        "dir": "rtl"
+      },
+      "file": "ar/work/embryolisse-shopify-optimization/index.html"
+    },
+    {
       "route": "/ar/work/eventgift-egypt/",
       "locale": "ar",
       "canonicalURL": "https://engmuhammednasser.github.io/ar/work/eventgift-egypt/",
@@ -5368,7 +5486,7 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 100,
+        "links": 101,
         "buttons": 8,
         "labeledButtons": 2,
         "forms": 0,
@@ -9830,7 +9948,7 @@
           "nav": 2,
           "main": 1,
           "footer": 1,
-          "section": 5
+          "section": 6
         },
         "headings": [
           1,
@@ -9845,6 +9963,7 @@
           3,
           3,
           2,
+          2,
           2
         ],
         "images": {
@@ -9853,13 +9972,13 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 31,
+        "links": 33,
         "buttons": 2,
         "labeledButtons": 2,
         "forms": 0,
         "labels": 0,
         "skipLink": true,
-        "focusVisible": false,
+        "focusVisible": true,
         "workFilters": 0,
         "loadMore": 0,
         "externalLinksWithoutSafeRel": 0
@@ -9906,7 +10025,7 @@
           "nav": 2,
           "main": 1,
           "footer": 1,
-          "section": 8
+          "section": 9
         },
         "headings": [
           1,
@@ -9949,6 +10068,7 @@
           3,
           3,
           3,
+          2,
           2
         ],
         "images": {
@@ -9957,13 +10077,13 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 38,
+        "links": 40,
         "buttons": 2,
         "labeledButtons": 2,
         "forms": 0,
         "labels": 0,
         "skipLink": true,
-        "focusVisible": false,
+        "focusVisible": true,
         "workFilters": 0,
         "loadMore": 0,
         "externalLinksWithoutSafeRel": 0
@@ -10290,7 +10410,7 @@
           "nav": 2,
           "main": 1,
           "footer": 1,
-          "section": 5
+          "section": 6
         },
         "headings": [
           1,
@@ -10305,6 +10425,7 @@
           3,
           2,
           2,
+          2,
           2
         ],
         "images": {
@@ -10313,13 +10434,13 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 32,
+        "links": 34,
         "buttons": 2,
         "labeledButtons": 2,
         "forms": 0,
         "labels": 0,
         "skipLink": true,
-        "focusVisible": false,
+        "focusVisible": true,
         "workFilters": 0,
         "loadMore": 0,
         "externalLinksWithoutSafeRel": 0
@@ -11551,6 +11672,119 @@
       "file": "work/edusmart-system/index.html"
     },
     {
+      "route": "/work/embryolisse-shopify-optimization/",
+      "locale": "en",
+      "canonicalURL": "https://engmuhammednasser.github.io/work/embryolisse-shopify-optimization/",
+      "indexable": true,
+      "pageType": "case-study",
+      "enEquivalent": "/work/embryolisse-shopify-optimization/",
+      "arEquivalent": "/ar/work/embryolisse-shopify-optimization/",
+      "title": {
+        "value": "Embryolisse Saudi Arabia — Shopify Store Optimization | Muhammed Nasser",
+        "source": "static-html"
+      },
+      "description": {
+        "value": "Ongoing improvements to an existing skincare storefront, covering product discovery, Arabic localization, promotional and cart experiences, accessibility and performance.",
+        "source": "static-html"
+      },
+      "ogImage": "https://engmuhammednasser.github.io/projects/embryolisse-shopify-optimization/social-preview.jpg",
+      "metadata": {
+        "ogTitle": "Embryolisse Saudi Arabia — Shopify Store Optimization | Muhammed Nasser",
+        "ogDescription": "Ongoing improvements to an existing skincare storefront, covering product discovery, Arabic localization, promotional and cart experiences, accessibility and performance.",
+        "ogUrl": "https://engmuhammednasser.github.io/work/embryolisse-shopify-optimization/",
+        "ogType": "website",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Embryolisse Saudi Arabia — Shopify Store Optimization | Muhammed Nasser",
+        "twitterDescription": "Ongoing improvements to an existing skincare storefront, covering product discovery, Arabic localization, promotional and cart experiences, accessibility and performance.",
+        "twitterImage": "https://engmuhammednasser.github.io/projects/embryolisse-shopify-optimization/social-preview.jpg",
+        "robots": null,
+        "hreflangCount": 3,
+        "structuredDataCount": 2
+      },
+      "accessibility": {
+        "landmarks": {
+          "header": 1,
+          "nav": 3,
+          "main": 1,
+          "footer": 1,
+          "section": 13
+        },
+        "headings": [
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "images": {
+          "total": 72,
+          "meaningfulAlt": 72,
+          "emptyAlt": 0,
+          "missingAlt": 0
+        },
+        "links": 32,
+        "buttons": 72,
+        "labeledButtons": 72,
+        "forms": 0,
+        "labels": 0,
+        "skipLink": true,
+        "focusVisible": false,
+        "workFilters": 0,
+        "loadMore": 0,
+        "externalLinksWithoutSafeRel": 0
+      },
+      "language": {
+        "lang": "en",
+        "dir": "ltr"
+      },
+      "file": "work/embryolisse-shopify-optimization/index.html"
+    },
+    {
       "route": "/work/eventgift-egypt/",
       "locale": "en",
       "canonicalURL": "https://engmuhammednasser.github.io/work/eventgift-egypt/",
@@ -12188,7 +12422,7 @@
           "emptyAlt": 0,
           "missingAlt": 0
         },
-        "links": 100,
+        "links": 101,
         "buttons": 8,
         "labeledButtons": 2,
         "forms": 0,

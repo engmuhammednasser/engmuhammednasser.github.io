@@ -7,6 +7,7 @@ const budgets = [
   ["scripts/portfolio-effects.css", 13000, "interactive runtime styles"],
   ["scripts/blog.css", 10000, "Blog and technical article styles"],
   ["scripts/blog-copy.js", 4000, "PowerShell code-copy enhancement"],
+  ["scripts/embryolisse-case-study.css", 6000, "Embryolisse case-study layout"],
   ["scripts/work-archive.js", 12000, "Work progressive enhancement"],
   ["data/projects.json", 75000, "canonical project data"],
   ["work/index.html", 90000, "English Work shell"],
