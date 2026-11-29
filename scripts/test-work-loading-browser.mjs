@@ -11,9 +11,9 @@ const catalog = JSON.parse(catalogJson);
 const candidates = [process.env.CHROME_PATH, "C:/Program Files/Google/Chrome/Application/chrome.exe", "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"].filter(Boolean);
 const executablePath = candidates.find(existsSync);
 assert(executablePath, "Chrome/Chromium/Edge is required for Work recovery browser checks.");
-const port = 38130, origin = `http://127.0.0.1:${port}`;
+let origin;
 const server = spawn(process.execPath, ["scripts/serve.mjs"], {
-  cwd: root, env: { ...process.env, PORT: String(port), HOST: "127.0.0.1" },
+  cwd: root, env: { ...process.env, PORT: "0", HOST: "127.0.0.1" },
   stdio: ["ignore", "pipe", "pipe"], windowsHide: true
 });
 const failures = [];
@@ -116,9 +116,27 @@ async function retryCase(context, locale, width, failure) {
 
 try {
   await new Promise((done, reject) => {
-    const timer = setTimeout(() => reject(new Error("Work test server startup timed out")), 10000);
-    server.once("error", (error) => { clearTimeout(timer); reject(error); });
-    server.stdout.once("data", () => { clearTimeout(timer); done(); });
+    let output = "", errors = "";
+    const timer = setTimeout(() => finish(new Error(`Work test server startup timed out: ${errors}`)), 10000);
+    function finish(error) {
+      clearTimeout(timer);
+      server.removeListener("error", finish);
+      server.removeListener("exit", exited);
+      server.stdout.removeListener("data", ready);
+      error ? reject(error) : done();
+    }
+    function exited(code) { finish(new Error(`Work test server exited before startup (${code}): ${errors}`)); }
+    function ready(chunk) {
+      output += chunk.toString();
+      const match = output.match(/Static site running at (http:\/\/127\.0\.0\.1:\d+)\r?\n/);
+      if (!match) return;
+      origin = match[1];
+      finish();
+    }
+    server.stderr.on("data", (chunk) => { errors += chunk.toString(); });
+    server.once("error", finish);
+    server.once("exit", exited);
+    server.stdout.on("data", ready);
   });
   browser = await chromium.launch({ executablePath, headless: true, args: ["--no-sandbox", "--disable-gpu"] });
   for (const locale of ["en", "ar"]) {
