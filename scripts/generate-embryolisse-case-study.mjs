@@ -76,10 +76,15 @@ for (const locale of ["en", "ar"]) {
 }
 const catalogPath = join(root, "data/projects.json");
 const catalog = JSON.parse(readFileSync(catalogPath, "utf8"));
-const cover = media.get(data.hero_media);
+const cardCover = data.card_cover_media;
+if (!/^[a-z0-9-]+\.webp$/.test(cardCover)) throw new Error("Invalid Work card cover filename");
+const cardCoverPath = join(dest, cardCover);
+if (!existsSync(cardCoverPath)) throw new Error(`Missing Work card cover: ${cardCover}`);
+const cover = await sharp(cardCoverPath).metadata();
+if (cover.width < 1200 || cover.height < 900 || Math.abs(cover.width / cover.height - 4 / 3) > 0.01) throw new Error("Work card cover must be a high-resolution 4:3 image");
 const prior = catalog.projects.find((entry) => entry.slug === slug);
 const variant = (name) => existsSync(join(dest, "optimized", name)) ? `/projects/${slug}/optimized/${name}` : null;
-const project = { id: slug, slug, category: "ecommerce", featured: true, title: { en: data.intro.en.title, ar: data.intro.ar.title }, description: { en: data.intro.en.summary, ar: data.intro.ar.summary }, eyebrow: { en: data.intro.en.eyebrow, ar: data.intro.ar.eyebrow }, technologies: ["Shopify", "Liquid", "CSS", "JavaScript"], thumbnail: { original: imageUrl(data.hero_media), avif480: variant("thumb-480.avif"), avif800: variant("thumb-800.avif"), webp480: variant("thumb-480.webp"), webp800: variant("thumb-800.webp"), width: cover.width, height: cover.height, aspectRatio: cover.width / cover.height }, caseStudy: { en: route("en"), ar: route("ar") }, liveUrl: data.live_url, availability: "case-study+live", status: "published" };
+const project = { id: slug, slug, category: "ecommerce", featured: true, title: { en: data.intro.en.title, ar: data.intro.ar.title }, description: { en: data.intro.en.summary, ar: data.intro.ar.summary }, eyebrow: { en: data.intro.en.eyebrow, ar: data.intro.ar.eyebrow }, technologies: ["Shopify", "Liquid", "CSS", "JavaScript"], thumbnail: { original: imageUrl(cardCover), avif480: variant("thumb-480.avif"), avif800: variant("thumb-800.avif"), webp480: variant("thumb-480.webp"), webp800: variant("thumb-800.webp"), width: cover.width, height: cover.height, aspectRatio: cover.width / cover.height }, caseStudy: { en: route("en"), ar: route("ar") }, liveUrl: data.live_url, availability: "case-study+live", status: "published" };
 catalog.projects = [project, ...catalog.projects.filter((entry) => entry.slug !== slug)];
 writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + "\n");
 console.log(`Generated ${ids.length} improvements and ${media.size} shared assets in paired case studies.`);
