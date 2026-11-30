@@ -62,14 +62,14 @@
         "JavaScript"
       ],
       "thumbnail": {
-        "original": "/projects/embryolisse-shopify-optimization/e01-bundle-storefront-cover.webp",
+        "original": "/projects/embryolisse-shopify-optimization/storefront-card-cover.webp",
         "avif480": "/projects/embryolisse-shopify-optimization/optimized/thumb-480.avif",
         "avif800": "/projects/embryolisse-shopify-optimization/optimized/thumb-800.avif",
         "webp480": "/projects/embryolisse-shopify-optimization/optimized/thumb-480.webp",
         "webp800": "/projects/embryolisse-shopify-optimization/optimized/thumb-800.webp",
-        "width": 396,
-        "height": 634,
-        "aspectRatio": 0.6246056782334385
+        "width": 1424,
+        "height": 1068,
+        "aspectRatio": 1.3333333333333333
       },
       "caseStudy": {
         "en": "/work/embryolisse-shopify-optimization/",
