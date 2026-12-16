@@ -45,7 +45,8 @@
     "check:site": "node scripts/site-package.mjs --check",
     "test:site-package": "node --test scripts/test-site-package.mjs",
     "verify:site": "node scripts/verify-site.mjs",
-    "test:loading:browser": "node scripts/test-work-loading-browser.mjs && node scripts/test-screenshot-recovery.mjs"
+    "test:loading:browser": "node scripts/test-work-loading-browser.mjs && node scripts/test-screenshot-recovery.mjs",
+    "contact:form": "node scripts/apply-contact-form.mjs"
   },
   "engines": {
     "node": ">=20.9.0"
