@@ -10,7 +10,7 @@ const copy = {
   en: {
     heading: "Send a message",
     intro: "Prefer email over WhatsApp? Tell me about the project and I will reply by email.",
-    name: "Your name", email: "Email", company: "Company (optional)", budget: "Budget range (optional)",
+    name: "Your name", email: "Email", phone: "Phone or WhatsApp (optional)", company: "Company (optional)", budget: "Budget range (optional)",
     message: "What do you need built?", placeholder: "A short description of the project, the platform and the timeline.",
     send: "Send message",
     sent: "Thanks, your message has been sent. I will reply by email.",
@@ -19,7 +19,7 @@ const copy = {
   ar: {
     heading: "ابعت رسالة",
     intro: "لو بتفضّل الإيميل عن واتساب، اكتب لي تفاصيل المشروع وهرد عليك بالإيميل.",
-    name: "الاسم", email: "البريد الإلكتروني", company: "الشركة (اختياري)", budget: "الميزانية التقريبية (اختياري)",
+    name: "الاسم", email: "البريد الإلكتروني", phone: "الموبايل أو واتساب (اختياري)", company: "الشركة (اختياري)", budget: "الميزانية التقريبية (اختياري)",
     message: "محتاج تبني إيه؟", placeholder: "وصف قصير للمشروع والمنصة والمدة المتوقعة.",
     send: "إرسال الرسالة",
     sent: "شكرًا، رسالتك وصلت. هرد عليك بالإيميل.",
@@ -42,6 +42,7 @@ function section(locale) {
     + `<div class="cf-grid">`
     + field("name", c.name, `<input id="cf-name" name="name" required maxlength="120" autocomplete="name">`)
     + field("email", c.email, `<input id="cf-email" type="email" name="email" required maxlength="190" autocomplete="email" dir="ltr">`)
+    + field("phone", c.phone, `<input id="cf-phone" type="tel" name="phone" maxlength="40" autocomplete="tel" inputmode="tel" dir="ltr">`)
     + field("company", c.company, `<input id="cf-company" name="company" maxlength="150" autocomplete="organization">`)
     + field("budget", c.budget, `<input id="cf-budget" name="budget" maxlength="60">`)
     + field("message", c.message, `<textarea id="cf-message" name="message" required minlength="10" maxlength="5000" placeholder="${c.placeholder}"></textarea>`, true)
