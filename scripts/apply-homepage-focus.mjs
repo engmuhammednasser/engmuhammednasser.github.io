@@ -77,9 +77,9 @@ for (const [locale, c] of Object.entries(pages)) {
   const divEnd = html.lastIndexOf("</div>", chEnd);
   html = html.slice(0, divEnd) + `<p data-home-note>${c.finalNote}</p>` + html.slice(divEnd);
 
-  // Scoped styles, once.
+  // Scoped styles, once, at the start of <head>: the SEO generator re-appends its tags before </head>.
   html = html.replace(/<style data-home-focus>[\s\S]*?<\/style>/, "");
-  html = html.replace("</head>", `${STYLE}</head>`);
+  html = html.replace(/<head\b[^>]*>/i, (tag) => `${tag}${STYLE}`);
 
   fs.writeFileSync(c.file, html);
 }
